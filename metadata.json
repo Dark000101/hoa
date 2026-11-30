@@ -1,0 +1,6 @@
+{
+  "name": "Hóa Học AI Lab — Teachable Machine",
+  "description": "Hướng dẫn tương tác và phòng thí nghiệm ảo giúp tạo các phản ứng hóa học bằng mô hình nhận diện Teachable Machine.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
